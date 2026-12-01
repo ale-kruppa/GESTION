@@ -23,7 +23,7 @@ footer{color:var(--sec);font-size:13px;margin-top:48px;text-align:center}
 @media print{:root{color-scheme:light}body{background:#fff;font-size:12pt}.w{max-width:none;padding:0}.caja,.indice{border:1px solid #ddd}h2{page-break-after:avoid;margin-top:26px}.caja,.paso{page-break-inside:avoid}a{color:inherit;text-decoration:none}}
 </style></head><body><div class="w">
 
-<header><h1>Gestión</h1><p>Manual de uso · versión 48</p></header>
+<header><h1>Gestión</h1><p>Manual de uso · versión 52</p></header>
 
 <nav class="indice">
 <a href="#que-es">1. Qué es la gestión <span>›</span></a>
@@ -53,7 +53,7 @@ footer{color:var(--sec);font-size:13px;margin-top:48px;text-align:center}
 <div class="paso"><div class="num">3</div><div><b class="t">Borra los datos de prueba</b><span class="ruta">Menú ⚙ → Copias de seguridad → Empezar de cero → «Borrar todos los movimientos»</span>. Antes descarga una copia. Tus datos de empresa se conservan y puedes elegir si conservar clientes, distribuidores y materiales. Así la primera factura real será la <b>2026-0001</b>.</div></div>
 <div class="paso"><div class="num">4</div><div><b class="t">Haz una copia de seguridad</b>Después de las primeras facturas, y luego con regularidad (la app avisa cuando toca).</div></div>
 </div>
-<p class="aviso">Las facturas se numeran solas y de forma correlativa (año-número). No borres facturas reales: si hay un error, se corrige con otra factura.</p>
+<p class="aviso">Las facturas se numeran solas y de forma correlativa (año-número). Las facturas no se borran: si hay un error, se anula o se rectifica (ver Facturas).</p>
 
 <h2 id="inicio">3. Pantalla de inicio y menú</h2>
 <ul>
@@ -131,6 +131,15 @@ footer{color:var(--sec);font-size:13px;margin-top:48px;text-align:center}
 <div class="paso"><div class="num">3</div><div><b class="t">Fechas e importes</b>Fecha de emisión y de vencimiento (30 días por defecto), % de IVA, importe adicional si hace falta y, con IVA 0 %, la mención legal que corresponda.</div></div>
 <div class="paso"><div class="num">4</div><div><b class="t">Ver / Imprimir</b>La factura sale con tu barra de datos, el logo, el cliente, el detalle (materiales y mano de obra con su descripción), la forma de pago con el IBAN y los totales. Si ocupa varias hojas, cada hoja lleva «Factura N · Página X de Y».</div></div>
 </div>
+<h3>Anular o rectificar</h3>
+<p>Las facturas no se borran. En la lista de facturas, botón <b>«Anular o rectificar»</b>:</p>
+<ul>
+<li><b>No se envió al cliente:</b> queda «Anulada · no emitida» con su número. No cuenta en IVA, informes ni cobros.</li>
+<li><b>Se envió → Anular entera:</b> se crea una factura rectificativa (<b>R-2026-0001</b>, R-2026-0002…) con los importes en negativo. Se envía al cliente.</li>
+<li><b>Se envió → Corregir importe:</b> se pone la base correcta y la rectificativa lleva solo la diferencia.</li>
+<li>Al anular, el material vuelve al stock y los trabajos quedan libres para facturarlos otra vez.</li>
+<li>Una factura borrada en versiones anteriores se recupera en <span class="ruta">Menú ⚙ → Historial → Borrados → «Recuperar factura»</span>, con su número.</li>
+</ul>
 <p class="nota">Al imprimir, el navegador puede añadir fecha y dirección en los márgenes: desmarca «Encabezados y pies de página» en la ventana de impresión si aparecen.</p>
 
 <h2 id="cobros">10. Cobros</h2>
@@ -147,6 +156,8 @@ footer{color:var(--sec);font-size:13px;margin-top:48px;text-align:center}
 <li><b>Configuración fiscal:</b> % de IVA, IRPF del pago trimestral, cuota de autónomo, tipo de cotización y mínimo personal.</li>
 <li><b>Mínimos de mano de obra:</b> lo mínimo que hay que facturar de mano de obra al mes para cubrir gastos y cuota (punto de equilibrio) y para llegar a tu objetivo neto. En «Automático», los gastos son los reales del mes.</li>
 <li><b>Informes:</b> resumen por meses o trimestres (facturado, cobrado, materiales, gastos, impuestos y ganancia). Se puede imprimir o sacar en Excel.</li>
+<li><b>Modelo 347</b> (al final de Informes): clientes y distribuidores con más de 3.005,06 € en el año, IVA incluido, con su NIF y el reparto por trimestres. Se presenta en febrero del año siguiente; el botón «Excel 347» genera la lista para el contable. También muestra los que pasan del 80 % del límite.</li>
+<li><b>Tarifa plana:</b> en Configuración fiscal (Sí/No, fecha de alta y límite). Mientras dura, la Seguridad Social es solo la cuota fija y no se aparta nada más; la tarjeta del inicio muestra el beneficio del primer año frente al límite.</li>
 </ul>
 
 <h2 id="copias">12. Copias de seguridad y sincronización</h2>
