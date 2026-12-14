@@ -23,7 +23,7 @@ footer{color:var(--sec);font-size:13px;margin-top:48px;text-align:center}
 @media print{:root{color-scheme:light}body{background:#fff;font-size:12pt}.w{max-width:none;padding:0}.caja,.indice{border:1px solid #ddd}h2{page-break-after:avoid;margin-top:26px}.caja,.paso{page-break-inside:avoid}a{color:inherit;text-decoration:none}}
 </style></head><body><div class="w">
 
-<header><h1>Gestión</h1><p>Manual de uso · versión 53</p></header>
+<header><h1>Gestión</h1><p>Manual de uso · versión 54</p></header>
 
 <nav class="indice">
 <a href="#que-es">1. Qué es la gestión <span>›</span></a>
@@ -48,7 +48,7 @@ footer{color:var(--sec);font-size:13px;margin-top:48px;text-align:center}
 
 <h2 id="antes">2. Antes de empezar a facturar</h2>
 <div class="caja">
-<div class="paso"><div class="num">1</div><div><b class="t">Revisa tus datos</b><span class="ruta">Menú ⚙ → Mis datos</span>: nombre, <b>NIF</b> (8 números y una letra), dirección, código postal, localidad, teléfono, email, web, <b>IBAN</b> y logo. Es lo que sale en todas las facturas.</div></div>
+<div class="paso"><div class="num">1</div><div><b class="t">Revisa tus datos</b><span class="ruta">Menú ⚙ → Mis datos</span>: nombre, <b>NIF</b> (8 números y una letra), dirección, código postal, localidad, teléfono, email, web, <b>banco</b>, <b>IBAN</b> y logo. Es lo que sale en todas las facturas.</div></div>
 <div class="paso"><div class="num">2</div><div><b class="t">Pon una clave de borrado</b>En Mis datos, «Clave para operaciones protegidas». Se pide para eliminar registros, así no se borra nada por error.</div></div>
 <div class="paso"><div class="num">3</div><div><b class="t">Borra los datos de prueba</b><span class="ruta">Menú ⚙ → Copias de seguridad → Empezar de cero → «Borrar todos los movimientos»</span>. Antes descarga una copia. Tus datos de empresa se conservan y puedes elegir si conservar clientes, distribuidores y materiales. Así la primera factura real será la <b>2026-0001</b>.</div></div>
 <div class="paso"><div class="num">4</div><div><b class="t">Haz una copia de seguridad</b>Después de las primeras facturas, y luego con regularidad (la app avisa cuando toca).</div></div>
@@ -138,6 +138,7 @@ footer{color:var(--sec);font-size:13px;margin-top:48px;text-align:center}
 <li><b>Se envió → Anular entera:</b> se crea una factura rectificativa (<b>R-2026-0001</b>, R-2026-0002…) con los importes en negativo. Se envía al cliente.</li>
 <li><b>Se envió → Corregir importe:</b> se pone la base correcta y la rectificativa lleva solo la diferencia.</li>
 <li><b>IVA 0 % sin mención legal:</b> en la lista aparece el botón «Añadir mención legal» (por ejemplo, inversión del sujeto pasivo). Solo sale en las facturas a las que les falta.</li>
+<li><b>Corregir</b> (solo facturas sin cobros y que aún no se han enviado): cambiar la mención legal, quitar la línea «Mano de obra – Trabajo…» para que salga solo la descripción, y actualizar los datos del cliente con su ficha. Hay que marcar «Esta factura aún no se ha enviado al cliente».</li>
 <li>Al anular, el material vuelve al stock y los trabajos quedan libres para facturarlos otra vez.</li>
 <li>Una factura borrada en versiones anteriores se recupera en <span class="ruta">Menú ⚙ → Historial → Borrados → «Recuperar factura»</span>, con su número.</li>
 </ul>
